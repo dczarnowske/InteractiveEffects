@@ -15,11 +15,11 @@ as routines for estimating the number of factors.
  
 ## Installation
  
-The development version can be installed from GitHub using the `devtools` package:
+The development version can be installed from GitHub using the `pak` package:
  
 ```r
-# install.packages("devtools")
-devtools::install_github("dczarnowske/InteractiveEffects")
+# install.packages("pak")
+pak::pak("dczarnowske/InteractiveEffects")
 ```
  
 ## Example
