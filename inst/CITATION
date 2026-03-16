@@ -1,0 +1,40 @@
+bibentry(
+  bibtype     = "Article",
+  title       = "Inference in Unbalanced Panel Data Models with Interactive Fixed Effects",
+  author      = as.person("Daniel Czarnowske, Amrei Stammann"),
+  journal     = "ArXiv e-prints",
+  year        = "2020",
+  doi         = "10.48550/arXiv.2004.03414",
+  url         = "https://arxiv.org/abs/2004.03414",
+  header      = "To cite InteractiveEffects in publications use:",
+  textVersion = "Czarnowske, D., & Stammann, A. (2020). Inference in unbalanced panel data models with interactive fixed effects. arXiv preprint arXiv:2004.03414.",
+  encoding    = "UTF-8"
+)
+
+bibentry(
+  bibtype     = "Article",
+  title       = "Dynamic linear panel regression models with interactive fixed effects",
+  author      = as.person("Hyungsik Roger Moon, Martin Weidner"),
+  journal     = "Econometric Theory",
+  volume      = "33",
+  number      = "1",
+  pages       = "158--195",
+  year        = "2017",
+  doi         = "10.1017/S0266466615000328",
+  header      = "To cite the bias corrections of Moon and Weidner (2017) in publications use:",
+  textVersion = "Moon, H. R., & Weidner, M. (2017). Dynamic linear panel regression models with interactive fixed effects. Econometric Theory, 33(1), 158-195.",
+  encoding    = "UTF-8"
+)
+
+bibentry(
+  bibtype     = "Article",
+  title       = "Inference in Unbalanced Panel Data Models with Interactive Fixed Effects",
+  author      = as.person("Daniel Czarnowske, Amrei Stammann"),
+  journal     = "ArXiv e-prints",
+  year        = "2020",
+  doi         = "10.48550/arXiv.2004.03414",
+  url         = "https://arxiv.org/abs/2004.03414",
+  header      = "To cite the bias corrections of Czarnowske and Stammann (2020) in publications use:",
+  textVersion = "Czarnowske, D., & Stammann, A. (2020). Inference in unbalanced panel data models with interactive fixed effects. arXiv preprint arXiv:2004.03414.",
+  encoding    = "UTF-8"
+)
