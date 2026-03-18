@@ -15,7 +15,7 @@ as routines for estimating the number of factors.
  
 ## Installation
  
-The development version can be installed from GitHub using the `pak` package:
+The package can be installed from GitHub using the `pak` package:
  
 ```r
 # install.packages("pak")
@@ -41,8 +41,8 @@ pd <- panel_data(df, "id", "time")
 reg <- lm_ie(y ~ y_lag, pd, r = 1)
  
 # Apply bias correction for heteroscedasticity and predetermined regressors
-reg_bc <- bias_correction(reg, L = 5L, xs_het = TRUE, ts_het = TRUE)
+reg_bc <- bias_correction(reg, L = 5, xs_het = TRUE, ts_het = TRUE)
  
-# Inspect the bias-corrected results
+# Inspect the debiased results
 summary(reg_bc)
 ```
