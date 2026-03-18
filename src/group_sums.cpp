@@ -59,40 +59,6 @@ arma::vec truncated_group_means(
 }
 
 
-// // [[Rcpp::export(name = "truncated_weighted_group_sums")]]
-// arma::vec truncated_weighted_group_sums(
-//     const arma::vec& v,
-//     const arma::vec& w,
-//     const arma::mat& PF,
-//     const int h,
-//     const Rcpp::List& ltk
-// ) {
-//   // auxiliary variables (fixed)
-//   const int J = ltk.size();
-//   
-//   // auxiliary variables
-//   double f;
-//   int g, j, t, T;
-//   arma::vec x(J);
-//   x.zeros();
-//   
-//   // compute truncated (weighted) group sums
-//   for (j = 0 ; j < J ; ++j) {
-//     Rcpp::IntegerVector indexes = ltk[j];
-//     T = indexes.size();
-//     for (g = 1 ; g <= h ; ++g) {
-//       f = static_cast<double>(T) / (T - g);
-//       for (t = g ; t < T ; ++t) {
-//         x(j) += PF(t, t - g) * v(indexes[t]) * w(indexes[t - g]) * f;
-//       }
-//     }
-//   }
-//   
-//   // return vector
-//   return x;
-// }
-
-
 // [[Rcpp::export(name = "truncated_weighted_group_sums")]]
 arma::vec truncated_weighted_group_sums(
     const arma::vec& v,
