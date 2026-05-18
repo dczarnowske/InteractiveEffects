@@ -53,6 +53,19 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+// pseudo_inverse
+arma::mat pseudo_inverse(const arma::mat& tL, const arma::mat& tF, const arma::imat& delta);
+RcppExport SEXP _InteractiveEffects_pseudo_inverse(SEXP tLSEXP, SEXP tFSEXP, SEXP deltaSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< const arma::mat& >::type tL(tLSEXP);
+    Rcpp::traits::input_parameter< const arma::mat& >::type tF(tFSEXP);
+    Rcpp::traits::input_parameter< const arma::imat& >::type delta(deltaSEXP);
+    rcpp_result_gen = Rcpp::wrap(pseudo_inverse(tL, tF, delta));
+    return rcpp_result_gen;
+END_RCPP
+}
 // two_least_squares
 arma::mat two_least_squares(const arma::mat& x, const arma::imat& delta, const arma::mat& tL);
 RcppExport SEXP _InteractiveEffects_two_least_squares(SEXP xSEXP, SEXP deltaSEXP, SEXP tLSEXP) {
@@ -126,6 +139,7 @@ static const R_CallMethodDef CallEntries[] = {
     {"_InteractiveEffects_group_sums", (DL_FUNC) &_InteractiveEffects_group_sums, 2},
     {"_InteractiveEffects_truncated_group_means", (DL_FUNC) &_InteractiveEffects_truncated_group_means, 4},
     {"_InteractiveEffects_truncated_weighted_group_sums", (DL_FUNC) &_InteractiveEffects_truncated_weighted_group_sums, 6},
+    {"_InteractiveEffects_pseudo_inverse", (DL_FUNC) &_InteractiveEffects_pseudo_inverse, 3},
     {"_InteractiveEffects_two_least_squares", (DL_FUNC) &_InteractiveEffects_two_least_squares, 3},
     {"_InteractiveEffects_weighted_within_ow", (DL_FUNC) &_InteractiveEffects_weighted_within_ow, 4},
     {"_InteractiveEffects_weighted_within_tw", (DL_FUNC) &_InteractiveEffects_weighted_within_tw, 6},

@@ -13,6 +13,10 @@ truncated_weighted_group_sums <- function(v, w, M, h, id, ltk) {
     .Call(`_InteractiveEffects_truncated_weighted_group_sums`, v, w, M, h, id, ltk)
 }
 
+pseudo_inverse <- function(tL, tF, delta) {
+    .Call(`_InteractiveEffects_pseudo_inverse`, tL, tF, delta)
+}
+
 two_least_squares <- function(x, delta, tL) {
     .Call(`_InteractiveEffects_two_least_squares`, x, delta, tL)
 }

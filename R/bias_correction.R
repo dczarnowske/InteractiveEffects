@@ -109,10 +109,13 @@ bias_correction.lm_ie <- function(fit, L = 0L, xs_het = FALSE, ts_het = FALSE, u
     beta_tilde <- beta_tilde + solve(W / n, B)
   }
   if (xs_het || ts_het) {
-    phi <- t(f) %*% crossprod(theta) %*% f
-    xi <- as.vector(lambda %*% crossprod(f) %*% solve(phi) %*% t(f))
-    if (!is.null(observed)) {
-      xi <- xi[observed]
+    if (is.null(observed)) {
+      xi <- as.vector(lambda %*% solve(crossprod(lambda)) %*% solve(crossprod(f)) %*% t(f))
+    } else {
+      delta <- matrix(NA_integer_, n, t)
+      delta[observed] <- 1L
+      delta[!observed] <- 0L
+      xi <- as.vector(pseudo_inverse(t(lambda), t(f), delta))[observed]
     }
     if (xs_het) {
       xt_10 <- apply(x, MARGIN = 2L, FUN = weighted_within_ow, M = t(lambda), id = pids[[1L]], ltk = lt[[2L]])

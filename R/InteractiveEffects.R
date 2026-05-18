@@ -15,8 +15,7 @@
 #' @importFrom
 #' softImpute complete impute lambda0 softImpute
 #' @importFrom
-#' stats .lm.fit coef cor model.matrix optim pnorm printCoefmat quantile 
-#' residuals rnorm rt sd vcov
+#' stats .lm.fit coef cor model.matrix optim pnorm printCoefmat quantile residuals rnorm rt sd vcov
 #' @useDynLib
 #' InteractiveEffects, .registration = TRUE
 NULL
